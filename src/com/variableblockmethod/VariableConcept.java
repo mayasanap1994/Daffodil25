@@ -4,7 +4,7 @@ public class VariableConcept {
 	int x = 10;  
 	int y=24;
 	static int m = 55;
-	static int n = 10;
+	static int n = 11;
 	
 	public void add() {
 		int p =99;
